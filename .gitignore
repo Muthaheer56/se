@@ -1,0 +1,77 @@
+# Compiled sources
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+.m2/
+*.pom
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+
+# Build directories
+out/
+bin/
+build/
+
+# Gradle
+.gradle/
+build/
+
+# IDE
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.h2.db
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Node modules (if using any frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Security
+secrets/
+private/
+
+# Temporary files
+temp/
+tmp/
+*.bak
